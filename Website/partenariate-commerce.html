@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- TITLE -->
-    <title>AlloExpress - Partenariat e-commerce</title>
+    <title>Sixphone - Partenariat Accessoires</title>
     <!-- ICON SITE -->
     <link rel="shortcut icon" href="assets/logo/logo_noir.png" type="image/png">
     <!-- CSS -->
@@ -15,26 +15,25 @@
 </head>
 <body>
     <section id="header">
-        <a href="index.html" class="logo"><img id="logo" src="assets/logo/logo_blanc.png" alt="Logo">ALLO EXPRESS</a>
+        <a href="index.html" class="logo"><img id="logo" src="" alt="[Logo Sixphone Blanc]">SIXPHONE</a>
         
         <div>
             <ul id="navbar">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="#news">Offres</a></li>
                 <li class="has-sous-nav">
-                    <a href="poles.html">Nos pôles</a>
+                    <a href="poles.html">Nos services</a>
                     <ul class="sous-nav">
-                        <li><a href="restauration.html">• Pôle restauration</a></li>
-                        <li><a href="e-commerce.html">• Pôle e-commerce</a></li>
-                        <li><a href="objet-personnel.html">• Pôle objet personnel</a></li>
+                        <li><a href="e-commerce.html">• Accessoires téléphoniques</a></li>
+                        <li><a href="restauration.html">• Impression de documents</a></li>
                     </ul>
                 </li>
                 <li><a href="recrutement.html">postuler</a></li>
                 <li class="has-sous-nav">
                     <a href="partenariat.html">partenariats</a>
                     <ul class="sous-nav">
-                        <li><a href="#" class="active">• restauration</a></li>
-                        <li><a href="partenariate-commerce.html">• e-commerce</a></li>
+                        <li><a href="#" class="active">• accessoires</a></li>
+                        <li><a href="partenariatrestauration.html">• impression</a></li>
                     </ul>
                 </li>
                 <li><a href="#install">Se connecter</a></li>
@@ -49,21 +48,68 @@
         
     </section> 
 
+    <section id="demande-partenariat">
+        <div class="container">
+            <h2>Demande de Partenariat - Accessoires Téléphoniques</h2>
+            <p>Devenez fournisseur ou partenaire B2B pour nos accessoires téléphoniques.</p>
+            <form id="partenariat-form">
+                <label for="entreprise">Nom de l'Entreprise / Marque :</label>
+                <input type="text" id="entreprise" name="entreprise" placeholder="Nom de votre entreprise" required>
     
+                <label for="contact">Nom du Contact :</label>
+                <input type="text" id="contact" name="contact" placeholder="Nom du contact principal" required>
     
+                <label for="type-produits">Type de Produits (Coques, Câbles, etc.) :</label>
+                <input type="text" id="type-produits" name="type-produits" placeholder="Quels produits proposez-vous ?" required>
+    
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" placeholder="Votre email" required>
+    
+                <label for="telephone">Numéro de Téléphone :</label>
+                <input type="tel" id="telephone" name="telephone" placeholder="Numéro de téléphone" required>
+    
+                <label for="site-web">Site Web ou Catalogue (Optionnel) :</label>
+                <input type="text" id="site-web" name="site-web" placeholder="Lien vers votre catalogue">
+    
+                <button type="submit" id="submit-btn">Soumettre</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById('partenariat-form').addEventListener('submit', function (e) {
+            e.preventDefault(); 
+    
+            const entreprise = document.getElementById('entreprise').value;
+            const contact = document.getElementById('contact').value;
+            const typeProduits = document.getElementById('type-produits').value;
+            const email = document.getElementById('email').value;
+            const telephone = document.getElementById('telephone').value;
+            const siteWeb = document.getElementById('site-web').value;
+    
+            const mailtoLink = `mailto:allo.express.dz@gmail.com?subject=Demande%20de%20Partenariat%20-%20Accessoires&body=
+                Entreprise: ${entreprise}%0A
+                Contact: ${contact}%0A
+                Type de Produits: ${typeProduits}%0A
+                Email: ${email}%0A
+                Téléphone: ${telephone}%0A
+                Site Web: ${siteWeb}`;
+    
+            window.location.href = mailtoLink;
+        });
+    </script>
 
     <footer id="footer">
         <div class="footer_container" id="footer_lawtsider">
-            <h3>ALLO EXPRESS</h3>
-            <p>La course contre la montre ⏱️!</p>
-            <a href="index.html"><img src="assets/logo/logo_noir.png" alt="FG Logo"></a>
+            <h3>SIXPHONE</h3>
+            <p>Accessoires et Impression de qualité !</p>
+            <a href="index.html"><img src="" alt="[Logo Sixphone Noir]"></a>
         </div>
         <div id="footer_menu" class="footer_container">
             <h3>MENU</h3>
             <ul>
-                <li><a href="restauration.html">Pôle restauration</a></li>
-                <li><a href="e-commerce.html">Pôle e-commerce</a></li>
-                <li><a href="objet-personnel.html">Pôles livraison objets personnel</a></li>
+                <li><a href="e-commerce.html">Accessoires téléphoniques</a></li>
+                <li><a href="restauration.html">Impression de documents</a></li>
             </ul>
         </div>
         <div id="footer_aboutus" class="footer_container">

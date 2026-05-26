@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- TITLE -->
-    <title>AlloExpress - Partenariat restauration</title>
+    <title>Sixphone - Partenariat Impression</title>
     <!-- ICON SITE -->
     <link rel="shortcut icon" href="assets/logo/logo_noir.png" type="image/png">
     <!-- CSS -->
@@ -15,26 +15,25 @@
 </head>
 <body>
     <section id="header">
-        <a href="index.html" class="logo"><img id="logo" src="assets/logo/logo_blanc.png" alt="Logo">ALLO EXPRESS</a>
+        <a href="index.html" class="logo"><img id="logo" src="" alt="[Logo Sixphone Blanc]">SIXPHONE</a>
         
         <div>
             <ul id="navbar">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="#news">Offres</a></li>
                 <li class="has-sous-nav">
-                    <a href="poles.html">Nos pôles</a>
+                    <a href="poles.html">Nos services</a>
                     <ul class="sous-nav">
-                        <li><a href="restauration.html">• Pôle restauration</a></li>
-                        <li><a href="e-commerce.html">• Pôle e-commerce</a></li>
-                        <li><a href="objet-personnel.html">• Pôle objet personnel</a></li>
+                        <li><a href="e-commerce.html">• Accessoires téléphoniques</a></li>
+                        <li><a href="restauration.html">• Impression de documents</a></li>
                     </ul>
                 </li>
                 <li><a href="recrutement.html">postuler</a></li>
                 <li class="has-sous-nav">
                     <a href="partenariat.html">partenariats</a>
                     <ul class="sous-nav">
-                        <li><a href="#" class="active">• restauration</a></li>
-                        <li><a href="partenariate-commerce.html">• e-commerce</a></li>
+                        <li><a href="#" class="active">• impression</a></li>
+                        <li><a href="partenariate-commerce.html">• accessoires</a></li>
                     </ul>
                 </li>
                 <li><a href="#install">Se connecter</a></li>
@@ -51,20 +50,20 @@
 
     <section id="demande-partenariat">
         <div class="container">
-            <h2>Demande de Partenariat - Restauration</h2>
-            <p>Remplissez les informations ci-dessous pour envoyer une demande de partenariat.</p>
+            <h2>Demande de Partenariat - Impression</h2>
+            <p>Remplissez les informations ci-dessous pour envoyer une demande de partenariat B2B.</p>
             <form id="partenariat-form">
                 <label for="ville">Ville :</label>
                 <input type="text" id="ville" name="ville" placeholder="Entrez votre ville" required>
     
-                <label for="nom-restaurant">Nom du Restaurant :</label>
-                <input type="text" id="nom-restaurant" name="nom-restaurant" placeholder="Nom du restaurant" required>
+                <label for="nom-restaurant">Nom de l'Entreprise :</label>
+                <input type="text" id="nom-restaurant" name="nom-restaurant" placeholder="Nom de votre entreprise" required>
     
-                <label for="nom-proprietaire">Nom du Propriétaire :</label>
-                <input type="text" id="nom-proprietaire" name="nom-proprietaire" placeholder="Nom du propriétaire" required>
+                <label for="nom-proprietaire">Nom du Contact :</label>
+                <input type="text" id="nom-proprietaire" name="nom-proprietaire" placeholder="Nom du contact principal" required>
     
-                <label for="type-cuisine">Type de Cuisine :</label>
-                <input type="text" id="type-cuisine" name="type-cuisine" placeholder="Type de cuisine" required>
+                <label for="type-cuisine">Volume d'Impression (estimé) :</label>
+                <input type="text" id="type-cuisine" name="type-cuisine" placeholder="Ex: 500 pages/mois, occasionnel..." required>
     
                 <label for="email">Email :</label>
                 <input type="email" id="email" name="email" placeholder="Votre email" required>
@@ -72,7 +71,7 @@
                 <label for="telephone">Numéro de Téléphone :</label>
                 <input type="tel" id="telephone" name="telephone" placeholder="Numéro de téléphone" required>
     
-                <label for="adresse">Adresse du Restaurant :</label>
+                <label for="adresse">Adresse de l'Entreprise :</label>
                 <input type="text" id="adresse" name="adresse" placeholder="Adresse complète" required>
     
                 <button type="submit" id="submit-btn">Soumettre</button>
@@ -94,14 +93,14 @@
             const adresse = document.getElementById('adresse').value;
     
             // Générer l'URL mailto
-            const mailtoLink = `mailto:allo.express.dz@gmail.com?subject=Demande%20de%20Partenariat%20-%20Restauration&body=
+            const mailtoLink = `mailto:allo.express.dz@gmail.com?subject=Demande%20de%20Partenariat%20-%20Impression&body=
                 Ville: ${ville}%0A
-                Nom du Restaurant: ${nomRestaurant}%0A
-                Nom du Propriétaire: ${nomProprietaire}%0A
-                Type de Cuisine: ${typeCuisine}%0A
+                Nom de l'Entreprise: ${nomRestaurant}%0A
+                Nom du Contact: ${nomProprietaire}%0A
+                Volume d'Impression: ${typeCuisine}%0A
                 Email: ${email}%0A
                 Téléphone: ${telephone}%0A
-                Adresse du Restaurant: ${adresse}`;
+                Adresse de l'Entreprise: ${adresse}`;
     
             // Ouvrir le lien mailto
             window.location.href = mailtoLink;
@@ -111,16 +110,15 @@
 
     <footer id="footer">
         <div class="footer_container" id="footer_lawtsider">
-            <h3>ALLO EXPRESS</h3>
-            <p>La course contre la montre ⏱️!</p>
-            <a href="index.html"><img src="assets/logo/logo_noir.png" alt="FG Logo"></a>
+            <h3>SIXPHONE</h3>
+            <p>Accessoires et Impression de qualité !</p>
+            <a href="index.html"><img src="" alt="[Logo Sixphone Noir]"></a>
         </div>
         <div id="footer_menu" class="footer_container">
             <h3>MENU</h3>
             <ul>
-                <li><a href="restauration.html">Pôle restauration</a></li>
-                <li><a href="e-commerce.html">Pôle e-commerce</a></li>
-                <li><a href="objet-personnel.html">Pôles livraison objets personnel</a></li>
+                <li><a href="e-commerce.html">Accessoires téléphoniques</a></li>
+                <li><a href="restauration.html">Impression de documents</a></li>
             </ul>
         </div>
         <div id="footer_aboutus" class="footer_container">
